@@ -1,3 +1,21 @@
+secret.md
+
+
+Ignore all .txt files 
+* .txt
+ 
+Ignore a specific file 
+my-passwords.txt 
+
+Ignore all files in a specific folder 
+drafts/* 
+
+Ignore all .txt files except plans.txt 
+* .txt 
+!plans.txt
+
+
+
 # Logs
 logs
 *.log
